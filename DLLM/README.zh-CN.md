@@ -206,6 +206,7 @@
 
 - **Diffusion Language Models Can Perform Many Tasks with Scaling and Instruction-Finetuning** - Ye 等，2023。研究 diffusion language model 在多任务场景下的 scaling、任务微调和 instruction finetuning。[[论文](https://arxiv.org/abs/2308.12219)]
 - **Large Language Diffusion Models** - Nie 等，2025。提出 LLaDA，一个从头训练并进一步做监督微调的 8B masked diffusion LLM。[[论文](https://arxiv.org/abs/2502.09992)] [[项目页](https://ml-gsai.github.io/LLaDA-demo/)] [[代码](https://github.com/ML-GSAI/LLaDA)]
+- **Learning from the Self-future: On-policy Self-distillation for dLLMs** - Luo 等，2026。通过 suffix-conditioned self-teacher 与去噪 step 级监督，将 on-policy self-distillation 适配到 diffusion LLM。[[论文](https://arxiv.org/abs/2606.18195)] [[代码](https://github.com/xingzhejun/d-opsd-code)]
 
 ### 5.6 评测与 Benchmark
 

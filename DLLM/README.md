@@ -206,6 +206,7 @@ Purpose:
 
 - **Diffusion Language Models Can Perform Many Tasks with Scaling and Instruction-Finetuning** - Ye et al., 2023. Studies scaling, task finetuning, and instruction finetuning for diffusion language models across multiple tasks. [[Paper](https://arxiv.org/abs/2308.12219)]
 - **Large Language Diffusion Models** - Nie et al., 2025. Introduces LLaDA, an 8B masked diffusion LLM trained from scratch and then supervised fine-tuned for instruction following. [[Paper](https://arxiv.org/abs/2502.09992)] [[Project](https://ml-gsai.github.io/LLaDA-demo/)] [[Code](https://github.com/ML-GSAI/LLaDA)]
+- **Learning from the Self-future: On-policy Self-distillation for dLLMs** - Luo et al., 2026. Adapts on-policy self-distillation to diffusion LLMs through suffix-conditioned self-teaching and denoising-step-level supervision. [[Paper](https://arxiv.org/abs/2606.18195)] [[Code](https://github.com/xingzhejun/d-opsd-code)]
 
 ### 5.6 Evaluation and Benchmarks
 
